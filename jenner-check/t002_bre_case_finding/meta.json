@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_bre_case_finding",
+  "source_file": "BRE_base_v3.sas",
+  "source_blob_sha": "66ef2f973509d7a9e8c81d398387833ea64b0e45",
+  "source_commit": "c5d0c2bad705e00590b7b38d2adbf57cb76bdf6b",
+  "notes": "Breast cancer case-finding: macro-parameterized PROC SQL (%let DISEASE/ICD10/CAN_END/MOR_END) matching cancer registry site codes and mortality underlying-cause codes against a 3-character ICD10 prefix. External UOWData libname (restricted health microdata) replaced with small synthetic DATALINES tables of the same column shape (unique_id, site/icda, diag_date/dod). Mock rows include both matching and non-matching codes to exercise the substr() prefix filter both ways. Logic and macro parameters unmodified."
+}

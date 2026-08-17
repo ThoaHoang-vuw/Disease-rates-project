@@ -1,0 +1,12 @@
+                                             BRE cancer registry case base
+
+unique_id  clin_code  event_date  source
+P00101     C500       05/03/2005  CAN
+P00102     C501       12/07/2010  CAN
+P00104     C502       01/11/2016  CAN
+
+                                                BRE mortality case base
+
+unique_id  icda  cod  source
+P00106     C500  BRE  MOR
+

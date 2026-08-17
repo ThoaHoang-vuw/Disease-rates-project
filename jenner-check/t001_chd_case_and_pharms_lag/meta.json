@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_chd_case_and_pharms_lag",
+  "source_file": "1_Create_CHD_base_v1 23_1.sas",
+  "source_blob_sha": "bbd4f53daad3731dc518c86bbb09e9897e8fd335",
+  "source_commit": "c5d0c2bad705e00590b7b38d2adbf57cb76bdf6b",
+  "notes": "Coronary Heart Disease case-finding: PROC SQL ICD9/ICD10 diagnosis+procedure matching against NMDS-shaped mock data, plus the %chd_pha macro's lag-based pharmaceutical-dispensing gap analysis (>=2 dispensings within a financial year), plus mortality-registration matching. External UOWData libname (restricted health microdata) replaced with small synthetic DATALINES tables of the same column shape; libname output removed (WORK tables used directly). Logic, macro body, and PROC options unmodified. Fixed one authoring bug of our own: a %chd_pha token inside a quoted PROC PRINT title re-triggered macro expansion mid-script -- rewrote the title text, not a Jenner issue."
+}
