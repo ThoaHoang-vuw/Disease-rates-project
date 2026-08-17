@@ -1,0 +1,15 @@
+                                    CHD disease episodes (unique_id, epi_sd, epi_ed)
+
+unique_id      epi_sd      epi_ed
+P00001     01/03/2010  01/03/2109
+P00002     15/06/2011  15/06/2110
+P00003     20/01/1999  20/01/2098
+P00005     12/02/2013  12/02/2112
+P00006     22/11/2014  22/11/2113
+P00007     11/11/2011  11/11/2110
+
+                        CHD via >=2 pharmaceutical dispensings within FY2006-07 (chd_pha macro)
+
+unique_id  event_date
+P00001     01/10/2006
+

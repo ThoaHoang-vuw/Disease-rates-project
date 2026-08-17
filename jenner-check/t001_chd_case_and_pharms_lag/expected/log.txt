@@ -1,0 +1,109 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA uowdata_nmds_diagsnew
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote uowdata_nmds_diagsnew (6 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA uowdata_pharms
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote uowdata_pharms (8 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA uowdata_mortality
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote uowdata_mortality (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table chdnmdbase created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table chdpharmsbase1 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA chdpharmsbase2
+
+
+NOTE: Read 3 rows from chdpharmsbase1.
+NOTE: Wrote chdpharmsbase2 (3 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=chdpharmsbase2
+
+NOTE: Read 3 rows from chdpharmsbase2.
+NOTE: Wrote chdpharmsbase2 (3 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA chdpharmsbase3
+
+
+NOTE: Read 3 rows from chdpharmsbase2.
+NOTE: Wrote chdpharmsbase3 (3 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA chdpharmsbase4
+
+
+NOTE: Read 2 rows from chdpharmsbase3.
+NOTE: Wrote chdpharmsbase4 (2 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA chdpharmsbase5200607
+
+
+NOTE: Read 2 rows from chdpharmsbase4.
+NOTE: Wrote chdpharmsbase5200607 (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table chdmorbase created.
+NOTE: PROC SQL statement used.
+NOTE: DATA chdbase1
+
+
+NOTE: Read 5 rows from chdnmdbase.
+NOTE: Read 2 rows from chdmorbase.
+NOTE: Wrote chdbase1 (7 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=chdbase1
+
+NOTE: Read 7 rows from chdbase1.
+NOTE: Wrote chdbase1 (7 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA chdbase2
+
+
+NOTE: Read 7 rows from chdbase1.
+NOTE: Wrote chdbase2 (6 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table chdbase3 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=chdbase3
+
+NOTE: PROC PRINT completed: 6 observations printed, 3 variables
+NOTE: PROC PRINT data=chdpharmsbase5200607
+
+NOTE: PROC PRINT completed: 1 observations printed, 2 variables
